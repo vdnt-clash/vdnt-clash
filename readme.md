@@ -15,24 +15,12 @@
 ## 🛡️ Player Card
 
 ```yaml
-name:        [Your Name]
+name:        [VEDANT MESHRAM]
 handle:      vdnt-clash
-class:       [Developer / Student / Designer]
-base:        [Your City, Country]
-level:       [Beginner / Intermediate / Advanced]
-main_quest:  [What you're working toward]
-side_quest:  [Something you're exploring]
-status:      🟢 Online and building
-```
 
 ## ⚔️ About Me
 
-- 👋 Hi, I'm **[Your Name]**, known as **vdnt-clash** in the code arena.
-- 🔭 Currently working on **[your project]**
-- 🌱 Currently learning **[tech / skill]**
-- 🤝 Looking to collaborate on **[type of projects]**
-- 💬 Ask me about **[topics you enjoy]**
-- ⚡ Fun fact: **[something unique about you]**
+- 👋 Hi, I'm **[VEDANT]**, known as **vdnt-clash** in the code arena.
 
 ## 🧰 My Arsenal
 
@@ -64,39 +52,15 @@ status:      🟢 Online and building
 
 </div>
 
-## 🏆 Achievements Unlocked
 
-| Badge | Achievement |
-|:-----:|:------------|
-| 🥇 | [Your biggest accomplishment] |
-| 🚀 | [A project you're proud of] |
-| 📚 | [A course or certification] |
-| 🎯 | [A goal you're chasing] |
 
-## 🗺️ Featured Quests
 
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| [**Project One**](https://github.com/vdnt-clash/project-one) | Short description of what it does | `HTML` `CSS` `JS` |
-| [**Project Two**](https://github.com/vdnt-clash/project-two) | Short description of what it does | `Python` |
-| [**Project Three**](https://github.com/vdnt-clash/project-three) | Short description of what it does | `React` |
-
-## 📡 Summon Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-vdnt--clash-181717?style=for-the-badge&logo=github)](https://github.com/vdnt-clash)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-id)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/your-id)
-[![Email](https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 </div>
 
 ---
 
 <div align="center">
-
-### 💛 Thanks for visiting my base!
 
 *"Code, clash, repeat."*
 
